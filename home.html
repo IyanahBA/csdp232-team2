@@ -1,29 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Flower Business Co. - Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Petaldrop - Home</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="page-home">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <header>
-        <h1>Flower Business Co.</h1>
-        <p>Your source for rare and exotic plants</p>
-        <nav>
-            <a href="home.html">Home</a>
+    <header class="site-header">
+        <h1>Petaldrop</h1>
+        <p>Flowers for every moment</p>
+        <nav aria-label="Main navigation">
+            <a href="home.html" aria-current="page">Home</a>
             <a href="catalog.html">Catalog</a>
             <a href="about.html">About</a>
         </nav>
     </header>
 
-    <div class="container">
-        <h2>Welcome to Flower Business Co.</h2>
-        <p>We grow and sell rare and exotic flowers. Every plant is raised in a tropical greenhouse so it arrives fresh and healthy.</p>
+    <main class="container" id="main-content">
+        <section class="home-intro" aria-labelledby="welcome-title">
+        <p class="eyebrow">A little beauty in every bloom</p>
+        <h2 id="welcome-title">Welcome to Petaldrop</h2>
+        <p>We grow and sell rare and exotic flowers. Every flower is raised in a tropical greenhouse so it arrives fresh and healthy.</p>
+        <a class="order-btn" href="catalog.html">Explore Our Flowers</a>
+        </section>
 
-        <hr>
+        <h2 class="section-title">Featured Flowers</h2>
 
-        <h2>Featured Flowers</h2>
+        <div class="product-grid">
 
         <div class="product-card">
             <h3>Blue Java Orchid</h3>
@@ -39,11 +45,13 @@
             <a class="btn" href="detail.html">View Details</a>
         </div>
 
-        <a class="order-btn" href="catalog.html">See the Full Catalog</a>
-    </div>
+        </div>
 
-    <footer>
-        <p>&copy; 2026 Flower Business Co.</p>
+        <div class="section-action"><a class="btn" href="catalog.html">See the Full Catalog</a></div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Petaldrop</p>
     </footer>
 
 </body>
