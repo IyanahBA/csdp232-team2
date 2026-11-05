@@ -1,26 +1,29 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Flower Business Co. - Catalog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Petaldrop - Catalog</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="page-catalog">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <header>
-        <h1>Flower Business Co.</h1>
-        <p>Your source for rare and exotic plants</p>
-        <nav>
+    <header class="site-header">
+        <h1>Petaldrop</h1>
+        <p>Flowers for every moment</p>
+        <nav aria-label="Main navigation">
             <a href="home.html">Home</a>
-            <a href="catalog.html">Catalog</a>
+            <a href="catalog.html" aria-current="page">Catalog</a>
             <a href="about.html">About</a>
         </nav>
     </header>
 
-    <div class="container">
+    <main class="container" id="main-content">
         <h2>Our Flower Catalog</h2>
         <p>Check out our current selection of exotic flowers available for order.</p>
 
+        <div class="product-grid">
         <div class="product-card">
             <h3>Blue Java Orchid</h3>
             <p>Species: Thalassia orchid</p>
@@ -41,10 +44,11 @@
             <p class="price">Price: $50.00</p>
             <a class="btn" href="detail.html">View Details</a>
         </div>
-    </div>
+        </div>
+    </main>
 
-    <footer>
-        <p>&copy; 2026 Flower Business Co.</p>
+    <footer class="site-footer">
+        <p>&copy; 2026 Petaldrop</p>
     </footer>
 
 </body>
