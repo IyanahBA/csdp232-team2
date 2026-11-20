@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank you</title>
+  <!-- Change css/style.css to your own CSS file if its name is different -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <h1>Thank you! We received your message.</h1>
+    <table>
+      {% for field, value in entry.items() %}
+      <tr><th>{{ field }}</th><td>{{ value }}</td></tr>
+      {% endfor %}
+    </table>
+    <p><a href="/">Back to the home page</a></p>
+  </main>
+</body>
+</html>
