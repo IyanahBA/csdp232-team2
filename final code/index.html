@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+<div class="hero-text"><p class="eyebrow">Rare blooms · Seeds to grow</p>
+<h1>Exotic flowers,<br><em>delivered fresh</em></h1>
+<p>Orchids that look painted, proteas as big as your hand, and seed packs with a planting guide in every one.</p>
+<a class="btn" href="/catalog.html">Shop now</a> <a class="btn ghost" href="/catalog.html?category=seeds">Grow your own</a></div>
+<div class="fan">{% for p in featured[:3] %}<a href="/detail.html?id={{ p.id }}" class="fan-{{ loop.index }}"><img src="{{ p.image }}" alt="{{ p.name }}"></a>{% endfor %}</div>
+</section>
+<div class="strip"><span>🚚 Free shipping over $60</span><span>❄️ Cooled packaging</span><span>🌱 Planting guide in every seed pack</span><span>💐 Replacement guarantee</span></div>
+
+<h2 class="sec">Shop by who you are</h2>
+<div class="trio">
+<a href="/catalog.html?category=seeds"><b>Home gardeners</b><span>Rare plants with clear growing instructions →</span></a>
+<a href="/catalog.html?category=flowers"><b>Gift givers</b><span>Something more unusual than roses →</span></a>
+<a href="/catalog.html"><b>Collectors &amp; event planners</b><span>Special varieties for collections, weddings and parties →</span></a></div>
+
+<h2 class="sec">Featured this week</h2>
+<div class="grid">{% for p in featured %}{% include "_card.html" %}{% endfor %}</div>
+
+<h2 class="sec">From grower to your door</h2>
+<ol class="steps"><li><b>Sourced</b>Specialist growers and seed suppliers</li><li><b>Packed</b>Cooled boxes so blooms stay fresh</li><li><b>Delivered</b>Fast shipping to your door</li><li><b>Supported</b>Care guides and a real person to ask</li></ol>
+{% endblock %}
