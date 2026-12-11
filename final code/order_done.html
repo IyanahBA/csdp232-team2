@@ -1,8 +1,0 @@
-{% extends "base.html" %}
-{% block content %}
-<h2>Thank you, {{ o.customer.name }}!</h2>
-<p>Your order <b>{{ o.id }}</b> is confirmed. We will email {{ o.customer.email }} to arrange payment and delivery.</p>
-<ul>{% for l in o["items"] %}<li>{{ l.qty }} × {{ l.name }} — ${{ "%.2f"|format(l.price * l.qty) }}</li>{% endfor %}</ul>
-<p>Shipping ${{ "%.2f"|format(o.shipping) }} · <b>Total ${{ "%.2f"|format(o.total) }}</b></p>
-<script>try{localStorage.removeItem("fbc_cart")}catch(e){}</script>
-{% endblock %}
