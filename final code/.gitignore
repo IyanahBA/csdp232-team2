@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+# customer data: never commit
+data/orders.json
+data/entries.json
+static/uploads/*
+!static/uploads/.gitkeep
