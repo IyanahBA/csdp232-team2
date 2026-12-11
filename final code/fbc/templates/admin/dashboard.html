@@ -1,0 +1,10 @@
+{% extends "admin/base.html" %}
+{% block content %}
+<h1>Dashboard</h1>
+<div class="stats"><div><b>{{ s.new_orders }}</b>New orders</div><div><b>{{ s.orders }}</b>Total orders</div>
+<div><b>${{ "%.2f"|format(s.revenue) }}</b>Revenue</div><div><b>{{ s.products }}</b>Products</div><div><b>{{ messages }}</b>Messages</div></div>
+<h2>Low stock (5 or fewer)</h2>
+<ul>{% for p in s.low %}<li><a href="/admin/products/{{ p.id }}">{{ p.name }}</a>: {{ p.stock }} left</li>{% else %}<li>All stocked up.</li>{% endfor %}</ul>
+<h2>Recent orders</h2>
+<table>{% for o in recent %}<tr><td>{{ o.id }}</td><td>{{ o.customer.name }}</td><td>${{ "%.2f"|format(o.total) }}</td><td>{{ o.status }}</td></tr>{% else %}<tr><td>No orders yet.</td></tr>{% endfor %}</table>
+{% endblock %}

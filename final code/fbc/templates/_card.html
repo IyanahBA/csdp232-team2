@@ -1,0 +1,4 @@
+<a class="card" href="/detail.html?id={{ p.id }}">
+<div class="pic {{ p.category }}"><img src="{{ p.image or '/img/placeholder.svg' }}" alt="{{ p.name }}" loading="lazy">
+<span class="tag">{{ "Seeds" if p.category == "seeds" else "Fresh cut" }}</span>{% if p.stock == 0 %}<span class="sold">Sold out</span>{% endif %}</div>
+<div class="info"><b>{{ p.name }}</b><small>{{ p.latin }}</small><span class="price-sm">${{ "%.2f"|format(p.price) }}</span></div></a>

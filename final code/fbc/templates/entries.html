@@ -1,0 +1,6 @@
+{% extends "admin/base.html" if admin else "base.html" %}
+{% block content %}
+<h2>Messages</h2>
+<table>{% for e in entries %}<tr><td>{{ e.submitted }}</td><td>{{ e.name }}<br><small>{{ e.email }}</small></td><td>{{ e.message }}</td></tr>
+{% else %}<tr><td>No messages yet.</td></tr>{% endfor %}</table>
+{% endblock %}

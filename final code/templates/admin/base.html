@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin · Flower Business Co.</title><link rel="stylesheet" href="/css/admin.css"></head><body>
+<aside><b>🌸 Admin</b>
+<a href="/admin/">Dashboard</a><a href="/admin/products">Products</a><a href="/admin/orders">Orders</a><a href="/admin/messages">Messages</a>
+<a href="/" target="_blank">View shop ↗</a>
+{% if session.admin %}<form method="post" action="/admin/logout"><input type="hidden" name="csrf" value="{{ csrf }}"><button>Log out</button></form>{% endif %}</aside>
+<main>{% if default_pw %}<p class="warn">Using the default admin password. Set ADMIN_PASSWORD before deploying.</p>{% endif %}
+{% for m in get_flashed_messages() %}<p class="flash">{{ m }}</p>{% endfor %}
+{% block content %}{% endblock %}</main></body></html>

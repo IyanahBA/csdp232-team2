@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Shop · Flower Business Co.{% endblock %}
+{% block content %}
+<h1 class="page-title">{{ {"flowers":"Exotic flowers","seeds":"Seed packs"}.get(cat, "The collection") }}</h1>
+<form class="filters" method="get" action="/catalog.html">
+<nav class="pills"><a class="{{ 'on' if not cat }}" href="/catalog.html">All</a><a class="{{ 'on' if cat=='flowers' }}" href="/catalog.html?category=flowers">Flowers</a><a class="{{ 'on' if cat=='seeds' }}" href="/catalog.html?category=seeds">Seeds</a></nav>
+{% if cat %}<input type="hidden" name="category" value="{{ cat }}">{% endif %}
+<input name="q" value="{{ q }}" placeholder="Search orchids, protea…"><button class="btn">Search</button></form>
+<div class="grid">{% for p in items %}{% include "_card.html" %}{% else %}<p>No products found.</p>{% endfor %}</div>
+{% endblock %}
